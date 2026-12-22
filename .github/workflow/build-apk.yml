@@ -37,4 +37,3 @@ jobs:
         with:
           name: safe-ultron-apk
           path: android/src-tauri/gen/android/app/build/outputs/apk/**/*.apk
-          
